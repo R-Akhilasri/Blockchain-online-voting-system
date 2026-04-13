@@ -1,0 +1,43 @@
+{
+  "name": "block",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server": "nodemon backend/server.js",
+    "client": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "@yudiel/react-qr-scanner": "^2.5.1",
+    "aadhaar-validator": "^1.1.0",
+    "axios": "^1.13.6",
+    "crypto-js": "^4.2.0",
+    "file-saver": "^2.0.5",
+    "framer-motion": "^12.34.3",
+    "fs": "^0.0.1-security",
+    "jimp": "^0.22.10",
+    "lucide-react": "^0.575.0",
+    "multer": "^2.1.1",
+    "node-cron": "^4.2.1",
+    "pdf-parse": "^2.4.5",
+    "pdf-poppler": "^0.2.3",
+    "qrcode-reader": "^1.0.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-webcam": "^7.2.0",
+    "recharts": "^3.7.0",
+    "string-similarity": "^4.0.4",
+    "tesseract.js": "^7.0.0",
+    "xlsx": "^0.18.5"
+  }
+}
